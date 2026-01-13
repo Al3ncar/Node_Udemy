@@ -1,0 +1,2 @@
+Exemplo de arquivo de texto.
+Olá, este é o conteúdo do arquivo!
